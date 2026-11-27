@@ -1,0 +1,452 @@
+[
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, who coined the term 'artificial intelligence' in 1956?",
+    "options": {
+      "A": "Marvin Minsky",
+      "B": "John McCarthy",
+      "C": "John Green Bot",
+      "D": "Jabril"
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"It was coined in 1956 by a computer scientist named John McCarthy.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How long did the Dartmouth Conference last?",
+    "options": {
+      "A": "Eight weeks",
+      "B": "Three days",
+      "C": "Two years",
+      "D": "Eight days"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"The Dartmouth Conference lasted eight weeks and got a bunch of computer scientists, cognitive psychologists, and mathematicians to join forces.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What prediction did cognitive scientist Marvin Minsky make in 1970?",
+    "options": {
+      "A": "AI would take over all government surveillance within five years.",
+      "B": "AI would completely end all car accidents by 1980.",
+      "C": "In three to eight years we will have a machine with the general intelligence of an average human being.",
+      "D": "Computers would stop improving by the year 2000."
+    },
+    "correct_answer": "C",
+    "explanation": "The answer is correct because the transcript states: \"In 1970, he claimed that in \"three to eight years we will have a machine with the general intelligence of an average human being.\"\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, how many operations per second could the IBM 7090 perform?",
+    "options": {
+      "A": "About 400 million operations",
+      "B": "About 600 billion operations",
+      "C": "Over 30 quadrillion operations",
+      "D": "About 200,000 operations"
+    },
+    "correct_answer": "D",
+    "explanation": "The answer is correct because the transcript states: \"Every second, the IBM 7090 could do about 200,000 operations.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How many operations per second could the original 2007 iPhone perform according to the transcript?",
+    "options": {
+      "A": "About 200,000 operations",
+      "B": "About 400 million operations",
+      "C": "About 600 billion operations",
+      "D": "Over 30 quadrillion operations"
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"When the first iPhone was released in 2007, it could do about 400 million operations per second.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What system was the IBM 7090 used to help with during its time?",
+    "options": {
+      "A": "The U.S. Air Force's Ballistic Missile Warning System",
+      "B": "Autonomous self-driving car navigation",
+      "C": "Automated credit card fraud detection",
+      "D": "Instagram ad targeting algorithms"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"At the time, that was enough computing power to help with the U.S. Air Force's Ballistic Missile Warning System.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How long would it take a human doing one operation per second without breaks to perform what the IBM 7090 did in one second?",
+    "options": {
+      "A": "12 and a half hours",
+      "B": "24 hours",
+      "C": "55 and a half hours",
+      "D": "100 hours"
+    },
+    "correct_answer": "C",
+    "explanation": "The answer is correct because the transcript states: \"But if you tried to do that it would take you 55 and a half hours!\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, how often have engineers doubled the number of transistors fitting in the same space since 1956?",
+    "options": {
+      "A": "Every two years or so",
+      "B": "Every six months",
+      "C": "Every year",
+      "D": "Every ten years"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"Every two years or so since 1956, engineers have doubled the number of transistors that can fit in the same amount of space.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How long would a program that takes a modern supercomputer one second to compute have taken the IBM 7090?",
+    "options": {
+      "A": "55 and a half hours",
+      "B": "100 years",
+      "C": "2,000 years",
+      "D": "4,753 years"
+    },
+    "correct_answer": "D",
+    "explanation": "The answer is correct because the transcript states: \"To put it another way, a program that would take a modern supercomputer one second to compute, would have taken the IBM 7090 4,753 years.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, what period was the field of AI basically frozen in until about 2010?",
+    "options": {
+      "A": "The AI Winter",
+      "B": "The Dark Ages",
+      "C": "The Silicon Freeze",
+      "D": "The Computing Pause"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"So until about 2010 or so, the field was basically frozen in what’s called the AI Winter.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Around what year did computers start to show signs of thawing the AI winter by having enough power to mimic certain brain functions?",
+    "options": {
+      "A": "1956",
+      "B": "1970",
+      "C": "1999",
+      "D": "2005"
+    },
+    "correct_answer": "D",
+    "explanation": "The answer is correct because the transcript states: \"So computers started to have enough computing power to mimic certain brain functions with artificial intelligence around 2005, and that’s when the AI winter started to show signs of thawing.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What is identified in the transcript as the second big development that kicked off the AI revolution?",
+    "options": {
+      "A": "Self-driving car hardware",
+      "B": "Paper punch cards",
+      "C": "The Internet and social media",
+      "D": "Microscopic sensors"
+    },
+    "correct_answer": "C",
+    "explanation": "The answer is correct because the transcript states: \"The second development that kicked off the AI revolution is something that you’re using right now: the Internet and social media.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "The way AI and automation are changing everything today is compared in the transcript to which historical event?",
+    "options": {
+      "A": "The Renaissance",
+      "B": "The Industrial Revolution in the 18th century",
+      "C": "The Agricultural Revolution",
+      "D": "The Digital Revolution of the 1990s"
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"The way AI and automation is changing everything, from commerce to jobs, is sort of like the Industrial Revolution in the 18th century.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, what could an AI back in 1956 potentially distinguish between?",
+    "options": {
+      "A": "A cat and a dog",
+      "B": "Jabril and John Green Bot",
+      "C": "A bagel and a donut",
+      "D": "A triangle and a circle"
+    },
+    "correct_answer": "D",
+    "explanation": "The answer is correct because the transcript states: \"Back then, an AI could maybe tell the difference between a triangle and a circle, but it definitely couldn’t recognize my face in a photo like John Green-bot did earlier!\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How many operations per second can Apple's iPhone X processor perform according to the transcript?",
+    "options": {
+      "A": "About 600 billion operations",
+      "B": "About 200,000 operations",
+      "C": "About 400 million operations",
+      "D": "Over 30 quadrillion operations"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"But ten years later, Apple says the iPhone X’s processor can do about 600 billion operations per second.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What food comparison does Jabril make when trying to hold a conversation with John Green Bot?",
+    "options": {
+      "A": "Apples and oranges",
+      "B": "A bagel and a donut",
+      "C": "Strawberries and play-doh",
+      "D": "Pizza and burgers"
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"Why would anyone choose a bagel when you have a perfectly good donut right here?\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "In the transcript, what two items does Jabril mention his baby niece putting in her mouth to learn from her actions?",
+    "options": {
+      "A": "An apple and dirt",
+      "B": "A cookie and paper",
+      "C": "A donut and a bagel",
+      "D": "A strawberry and play-doh"
+    },
+    "correct_answer": "D",
+    "explanation": "The answer is correct because the transcript states: \"My baby niece might put a strawberry in her mouth and decide that it’s tasty. And then she might put play-doh in her mouth and decide that it’s gross.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which three fields of experts joined forces during the Dartmouth Conference?",
+    "options": {
+      "A": "Computer scientists, cognitive psychologists, and mathematicians",
+      "B": "Software engineers, neurosurgeons, and physicists",
+      "C": "Data analysts, historians, and biologists",
+      "D": "Roboticists, linguists, and philosophers"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"The Dartmouth Conference lasted eight weeks and got a bunch of computer scientists, cognitive psychologists, and mathematicians to join forces.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How did the IBM 7090 computer store data in 1956?",
+    "options": {
+      "A": "Solid-state drives",
+      "B": "Giant cassette tapes",
+      "C": "Magnetic floppy disks",
+      "D": "Paper punch cards"
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"It filled a whole room, stored data on basically giant cassette tapes, and took instructions using paper punch cards.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How did the IBM 7090 computer take instructions in 1956?",
+    "options": {
+      "A": "Voice commands",
+      "B": "Touchscreens",
+      "C": "Wireless signals",
+      "D": "Paper punch cards"
+    },
+    "correct_answer": "D",
+    "explanation": "The answer is correct because the transcript states: \"It filled a whole room, stored data on basically giant cassette tapes, and took instructions using paper punch cards.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, how many operations per second can a modern supercomputer perform?",
+    "options": {
+      "A": "Over 30 million operations",
+      "B": "Over 600 billion operations",
+      "C": "Over 30 quadrillion operations",
+      "D": "Over 400 trillion operations"
+    },
+    "correct_answer": "C",
+    "explanation": "The answer is correct because the transcript states: \"And a modern supercomputer, which does computational functions like the IBM 7090 did, can do over 30 quadrillion operations per second.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What is defined in the transcript as a machine's ability to interpret data, learn from it, and adapt to achieve specific goals?",
+    "options": {
+      "A": "Artificial intelligence",
+      "B": "Industrial automation",
+      "C": "Supercomputing",
+      "D": "Virtual reality"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"A machine is said to have artificial intelligence if it can interpret data, potentially learn from the data, and use that knowledge to adapt and achieve specific goals.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What specific task was John Green Bot able to perform in the demonstration program?",
+    "options": {
+      "A": "Navigate across the room",
+      "B": "Classify whether a photo was of Jabril or not Jabril",
+      "C": "Hold a conversation about breakfast foods",
+      "D": "Screen job applications for high school students"
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"If he can correctly classify that new photo, we could say that John Green-bot has some artificial intelligence!\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What response does Siri give when Jabril asks 'Is AI going to kill us all?'",
+    "options": {
+      "A": "\"Yes, absolutely.\"",
+      "B": "\"I don’t understand ‘Is AI going to kill us all.’\"",
+      "C": "\"No, AI will protect humanity.\"",
+      "D": "\"I cannot answer that question right now.\""
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"Is AI going to kill us all?” Siri: “I don’t understand ‘Is AI going to kill us all.’”\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which concept is specifically mentioned as being developed during and shortly after the Dartmouth Conference?",
+    "options": {
+      "A": "Self-driving cars",
+      "B": "Social media algorithms",
+      "C": "Smartphone autocompletion",
+      "D": "Artificial neural networks"
+    },
+    "correct_answer": "D",
+    "explanation": "The answer is correct because the transcript states: \"Many of the concepts that we’ll talk about in Crash Course AI, like artificial neural networks, were dreamed up and developed during this conference and in the few years that followed.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, what metric is being referenced when discussing processor operations per second for nerds?",
+    "options": {
+      "A": "RAM",
+      "B": "GigaHertz",
+      "C": "FLOPS",
+      "D": "Bandwidth"
+    },
+    "correct_answer": "C",
+    "explanation": "The answer is correct because the transcript states: \"(For all the nerds out there, listen you’re right, it’s not quite that simple - we’re just talking about FLOPS here)\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which episode of Crash Course AI does Jabril mention will dive deeper into the idea of 'learning from the data'?",
+    "options": {
+      "A": "Episode 4",
+      "B": "Episode 2",
+      "C": "Episode 8",
+      "D": "Episode 10"
+    },
+    "correct_answer": "A",
+    "explanation": "The answer is correct because the transcript states: \"Now, the idea of “learning from the data” is kind of a new approach. But we’ll get into that more in episode 4.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What video recommendation is mentioned at the end of the transcript for viewers who want to learn how computers got so fast?",
+    "options": {
+      "A": "Turing Machines",
+      "B": "Moore's Law",
+      "C": "The History of Silicon Valley",
+      "D": "Quantum Computing"
+    },
+    "correct_answer": "B",
+    "explanation": "The answer is correct because the transcript states: \"And if you want to learn more about how computers got so fast, check out our video on Moore’s Law.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What feature of a computer directly influences its speed according to the transcript?",
+    "options": {
+      "A": "The size of its cassette tapes",
+      "B": "The total length of its internal wiring",
+      "C": "The number of transistors it has to do operations",
+      "D": "The amount of paper punch cards fed into it"
+    },
+    "correct_answer": "C",
+    "explanation": "The answer is correct because the transcript states: \"The speed of a computer is linked to the number of transistors it has to do operations.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What quote from a friend does Jabril share regarding how history views revolutions?",
+    "options": {
+      "A": "\"Revolutions happen in the blink of an eye.\"",
+      "B": "\"Technology moves faster than human understanding.\"",
+      "C": "\"History reminds us that revolutions are not so much events as they are processes.\"",
+      "D": "\"Every revolution begins with a single invention.\""
+    },
+    "correct_answer": "C",
+    "explanation": "The answer is correct because the transcript states: \"As a friend once said: “History reminds us that revolutions are not so much events as they are processes.”\"",
+    "difficulty": "medium"
+  }
+]

@@ -1,0 +1,20 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local transcript and old test quiz files
+seeds/transcript.txt
+seeds/quizQuestions/ai/undefined-week-1.json
+seeds/quizQuestions/ai/week-1.json
