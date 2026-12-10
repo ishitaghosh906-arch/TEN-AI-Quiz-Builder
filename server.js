@@ -232,7 +232,7 @@ app.post("/api/generate", async (req, res) => {
             "seeds",
             "quizQuestions",
             "ai",
-            `${duration}-week-1.json`
+            "6months-week-1.json"
         );
 
         if (fs.existsSync(backupPath)) {

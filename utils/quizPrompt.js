@@ -7,8 +7,12 @@ Generate exactly 30 unique multiple-choice questions.
 
 PROJECT DETAILS:
 Domain: ${domain}
-Duration: ${duration}
 Week: ${weekNumber}
+
+IMPORTANT:
+The selected project duration (${duration}) is only used for project categorization.
+It must NOT change the quiz content, question difficulty, question count, or generation logic.
+Generate the quiz using exactly the same rules for every duration.
 
 SOURCE:
 Use ONLY the transcript below.
