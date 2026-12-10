@@ -1,94 +1,76 @@
 function buildQuizPrompt({ domain, duration, weekNumber, transcript }) {
-    return `
-You are an expert educational quiz generator.
 
-Your task is to generate exactly 30 high-quality MCQs
-based ONLY on the supplied video transcript.
+    return `
+You are an expert educational MCQ quiz generator.
+
+Generate exactly 30 unique multiple-choice questions.
 
 PROJECT DETAILS:
 Domain: ${domain}
 Duration: ${duration}
-Week Number: ${weekNumber}
+Week: ${weekNumber}
 
-VIDEO TRANSCRIPT:
+SOURCE:
+Use ONLY the transcript below.
+Do not use outside information.
+
+TRANSCRIPT:
 """
 ${transcript}
 """
 
-QUESTION RULES:
+QUESTION REQUIREMENTS:
 
-1. Generate exactly 30 unique questions.
-2. Every question must be answerable using the transcript.
-3. Do not introduce outside information.
-4. Use clear and simple English.
-5. Each question must have exactly four options: A, B, C, D.
-6. Only one option must be correct.
-7. All four options must be distinct.
-8. Wrong options must be believable and relevant.
-9. Do not use "All of the above".
-10. Do not use "None of the above".
-11. Avoid trick questions.
+1. Generate exactly 30 questions.
+2. Every question must be based on the transcript.
+3. Use simple, clear English.
+4. Each question must have four distinct options: A, B, C, D.
+5. Only one option must be correct.
+6. Do not use "All of the above".
+7. Do not use "None of the above".
+8. Avoid duplicate questions.
 
-ANSWER RULES:
-
-12. correct_answer must be A, B, C, or D.
-13. The correct answer must be factually supported by the transcript.
-14. Never change a correct answer just to balance the answer distribution.
-
-EXPLANATION AND EVIDENCE RULES:
-
-15. Every explanation must explain why the correct answer is right.
-16. Every explanation must include an exact supporting quote from the transcript.
-17. Put the exact transcript quote inside double quotation marks.
-18. Do not paraphrase or modify the quoted sentence.
-19. Keep the explanation concise.
-
-DIFFICULTY DISTRIBUTION:
-
-20. Exactly 10 easy questions.
-21. Exactly 10 medium questions.
-22. Exactly 10 hard questions.
+DIFFICULTY:
+- Exactly 10 easy questions.
+- Exactly 10 medium questions.
+- Exactly 10 hard questions.
 
 ANSWER DISTRIBUTION:
+- Exactly 8 answers A.
+- Exactly 8 answers B.
+- Exactly 7 answers C.
+- Exactly 7 answers D.
 
-23. Exactly 8 questions with answer A.
-24. Exactly 8 questions with answer B.
-25. Exactly 7 questions with answer C.
-26. Exactly 7 questions with answer D.
-27. Randomize the positions of correct answers.
+EXPLANATIONS:
+1. Explain why the correct answer is right.
+2. Include one exact supporting sentence from the transcript.
+3. Put the exact quote inside double quotation marks.
+4. Do not modify the quoted sentence.
+5. Keep explanations concise.
 
-FINAL VALIDATION:
+REQUIRED VALUES:
 
-28. Check all 30 questions before returning the result.
-29. Ensure there are no duplicate questions.
-30. Ensure all options are distinct.
-31. Ensure every explanation contains an exact transcript quote.
-32. Ensure the correct answer matches the actual correct option.
+Every question must contain:
 
-IMPORTANT:
-Return ONLY a valid JSON array.
+- domain: "${domain}"
+- duration_type: "${duration}"
+- week_number: ${weekNumber}
+- question_text: string
+- options: object containing A, B, C, D
+- correct_answer: A, B, C, or D
+- explanation: string
+- difficulty: easy, medium, or hard
+
+FINAL INSTRUCTIONS:
+
+Return exactly 30 questions as a JSON array.
+
+Return ONLY valid JSON.
 Do not include Markdown.
-Do not include additional text.
+Do not include explanations outside the JSON array.
+Do not leave the JSON incomplete.
 
-REQUIRED JSON FORMAT:
-
-[
-  {
-    "domain": "${domain}",
-    "duration_type": "${duration}",
-    "week_number": ${weekNumber},
-    "question_text": "Question text",
-    "options": {
-      "A": "Option A",
-      "B": "Option B",
-      "C": "Option C",
-      "D": "Option D"
-    },
-    "correct_answer": "A",
-    "explanation": "The answer is correct because the transcript states: \\"exact transcript sentence\\".",
-    "difficulty": "easy"
-  }
-]
+Keep each explanation short to avoid unnecessary output.
 `;
 }
 

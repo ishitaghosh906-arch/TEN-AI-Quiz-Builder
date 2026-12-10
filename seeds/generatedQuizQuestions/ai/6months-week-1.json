@@ -1,0 +1,452 @@
+[
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Who coined the term 'artificial intelligence' in 1956?",
+    "options": {
+      "A": "John McCarthy",
+      "B": "Marvin Minsky",
+      "C": "John Green",
+      "D": "Jabril"
+    },
+    "correct_answer": "A",
+    "explanation": "John McCarthy created the term artificial intelligence in 1956. As stated in the text, \"It was coined in 1956 by a computer scientist named John McCarthy.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How long did the Dartmouth Conference last?",
+    "options": {
+      "A": "Two weeks",
+      "B": "Eight weeks",
+      "C": "Six months",
+      "D": "One year"
+    },
+    "correct_answer": "B",
+    "explanation": "The Dartmouth Conference was an eight-week event for academics. The transcript notes, \"The Dartmouth Conference lasted eight weeks and got a bunch of computer scientists, cognitive psychologists, and mathematicians to join forces.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What was the most advanced computer during the 1956 Dartmouth Conference?",
+    "options": {
+      "A": "Apple iPhone X",
+      "B": "Roomba",
+      "C": "IBM 7090",
+      "D": "Alexa"
+    },
+    "correct_answer": "C",
+    "explanation": "The IBM 7090 was the top computer during the conference. The transcript confirms, \"During the Dartmouth Conference in 1956, the most advanced computer was the IBM 7090.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "In what year was the term 'artificial intelligence' first coined?",
+    "options": {
+      "A": "1970",
+      "B": "2005",
+      "C": "2010",
+      "D": "1956"
+    },
+    "correct_answer": "D",
+    "explanation": "The term was coined in 1956 at Dartmouth. As stated in the text, \"It was coined in 1956 by a computer scientist named John McCarthy.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "To which historical period is AI's impact on commerce and jobs compared in the transcript?",
+    "options": {
+      "A": "The Industrial Revolution in the 18th century",
+      "B": "The Scientific Revolution in the 16th century",
+      "C": "The Renaissance in the 14th century",
+      "D": "The Digital Revolution of the 1990s"
+    },
+    "correct_answer": "A",
+    "explanation": "The overall impact of AI on jobs and trade parallels the Industrial Revolution. The transcript mentions, \"The way AI and automation is changing everything, from commerce to jobs, is sort of like the Industrial Revolution in the 18th century.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What term describes the frozen period of AI development prior to around 2010?",
+    "options": {
+      "A": "The Digital Pause",
+      "B": "The AI Winter",
+      "C": "The Machine Sleep",
+      "D": "The Computing Frost"
+    },
+    "correct_answer": "B",
+    "explanation": "The era of slowed progress is known as the AI Winter. The transcript states, \"So until about 2010 or so, the field was basically frozen in what’s called the AI Winter.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Besides increased computing power, what second major development helped kick off the modern AI revolution?",
+    "options": {
+      "A": "Paper punch cards",
+      "B": "Cassette tapes",
+      "C": "The Internet and social media",
+      "D": "Microscopic sensors"
+    },
+    "correct_answer": "C",
+    "explanation": "The rise of online platforms supplied massive datasets needed for AI. The text states, \"The second development that kicked off the AI revolution is something that you’re using right now: the Internet and social media.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Around what year did computers gain enough computing power to mimic certain brain functions, starting the end of the AI winter?",
+    "options": {
+      "A": "1956",
+      "B": "1970",
+      "C": "1990",
+      "D": "2005"
+    },
+    "correct_answer": "D",
+    "explanation": "The AI winter began thawing around 2005 due to processing gains. The transcript says, \"So computers started to have enough computing power to mimic certain brain functions with artificial intelligence around 2005, and that’s when the AI winter started to show signs of thawing.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which cognitive scientist at the Dartmouth Conference famously predicted human-level general intelligence by 1978?",
+    "options": {
+      "A": "Marvin Minsky",
+      "B": "John McCarthy",
+      "C": "Jabril",
+      "D": "John Green"
+    },
+    "correct_answer": "A",
+    "explanation": "Marvin Minsky made overly optimistic forecasts about general AI. The text explains, \"For example, Marvin Minsky was a talented cognitive scientist who was part of the Dartmouth Conference.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What components have doubled in density roughly every two years since 1956 to boost computer speeds?",
+    "options": {
+      "A": "Cassette tapes",
+      "B": "Transistors",
+      "C": "Paper punch cards",
+      "D": "Sensors"
+    },
+    "correct_answer": "B",
+    "explanation": "Adding more transistors per space unit directly drives hardware acceleration. The transcript states, \"Every two years or so since 1956, engineers have doubled the number of transistors that can fit in the same amount of space.\"",
+    "difficulty": "easy"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to the transcript, how is artificial intelligence defined?",
+    "options": {
+      "A": "A system that carries out physical labor faster than any human worker",
+      "B": "A machine with physical senses, a body, and a biological brain",
+      "C": "A machine's ability to interpret data, potentially learn from it, and adapt to achieve goals",
+      "D": "A generalized program capable of solving any human problem instantly"
+    },
+    "correct_answer": "C",
+    "explanation": "AI requires data processing, learning capability, and goal adaptation. The text notes, \"A machine is said to have artificial intelligence if it can interpret data, potentially learn from the data, and use that knowledge to adapt and achieve specific goals.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How many operations per second could the IBM 7090 process?",
+    "options": {
+      "A": "400 million",
+      "B": "600 billion",
+      "C": "30 quadrillion",
+      "D": "About 200,000"
+    },
+    "correct_answer": "D",
+    "explanation": "The IBM 7090 performed 200,000 calculations each second. The transcript records, \"Every second, the IBM 7090 could do about 200,000 operations.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How long would it take a human to complete 200,000 operations at a rate of one per second without breaks?",
+    "options": {
+      "A": "55 and a half hours",
+      "B": "8 weeks",
+      "C": "4,753 years",
+      "D": "10 years"
+    },
+    "correct_answer": "A",
+    "explanation": "A human would require over 55 hours to match one second of IBM 7090 processing. The transcript says, \"But if you tried to do that it would take you 55 and a half hours!\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How many operations per second could the original iPhone (2007) perform?",
+    "options": {
+      "A": "About 200,000",
+      "B": "About 400 million",
+      "C": "About 600 billion",
+      "D": "Over 30 quadrillion"
+    },
+    "correct_answer": "B",
+    "explanation": "The 2007 iPhone could handle 400 million calculations every second. The text mentions, \"When the first iPhone was released in 2007, it could do about 400 million operations per second.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "According to Apple's metrics in the transcript, how many operations per second can the iPhone X process?",
+    "options": {
+      "A": "400 million",
+      "B": "200,000",
+      "C": "About 600 billion",
+      "D": "30 quadrillion"
+    },
+    "correct_answer": "C",
+    "explanation": "The iPhone X chip achieves 600 billion operations each second. The transcript states, \"But ten years later, Apple says the iPhone X’s processor can do about 600 billion operations per second.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What is the speed capacity of a modern supercomputer according to the transcript?",
+    "options": {
+      "A": "200,000 operations per second",
+      "B": "400 million operations per second",
+      "C": "600 billion operations per second",
+      "D": "Over 30 quadrillion operations per second"
+    },
+    "correct_answer": "D",
+    "explanation": "Modern supercomputers execute quadrillions of calculations per second. The text specifies, \"And a modern supercomputer, which does computational functions like the IBM 7090 did, can do over 30 quadrillion operations per second.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How long would it have taken the IBM 7090 to compute a task that takes a modern supercomputer just one second?",
+    "options": {
+      "A": "4,753 years",
+      "B": "55 and a half hours",
+      "C": "100 years",
+      "D": "8 years"
+    },
+    "correct_answer": "A",
+    "explanation": "Comparing 1956 hardware to modern supercomputers shows a massive gap in computing time. The text states, \"To put it another way, a program that would take a modern supercomputer one second to compute, would have taken the IBM 7090 4,753 years.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What critical factor did scientists at the Dartmouth Conference underestimate about practical AI development?",
+    "options": {
+      "A": "The interest of fiction writers in futuristic concepts",
+      "B": "How much data and computing power an AI would need to solve complex problems",
+      "C": "The historical influence of the 18th-century Industrial Revolution",
+      "D": "The rate at which social media platforms would expand"
+    },
+    "correct_answer": "B",
+    "explanation": "Early AI researchers underestimated hardware and data needs. The transcript reveals, \"Scientists at the Dartmouth Conference seriously underestimated how much data and computing power an AI would need to solve complex, real world problems.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which academic group was NOT among those listed as attending the Dartmouth Conference?",
+    "options": {
+      "A": "Computer scientists",
+      "B": "Cognitive psychologists",
+      "C": "Professional fiction writers",
+      "D": "Mathematicians"
+    },
+    "correct_answer": "C",
+    "explanation": "Fiction writers were not listed as attendees of the conference. The transcript notes, \"The Dartmouth Conference lasted eight weeks and got a bunch of computer scientists, cognitive psychologists, and mathematicians to join forces.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What specific image recognition task was John Green-bot programmed to do in the episode's example?",
+    "options": {
+      "A": "Navigate to studio locations",
+      "B": "Differentiate between donuts and bagels",
+      "C": "Identify photos of any member of the production crew",
+      "D": "Classify a photo as being Jabril or not Jabril"
+    },
+    "correct_answer": "D",
+    "explanation": "John Green-bot's task was strictly limited to recognizing Jabril's face. The text explains, \"This program looks at a bunch of photos, some of me and some of not of me, and then learns from those data.\"",
+    "difficulty": "medium"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which military application utilized the computing capabilities of the IBM 7090?",
+    "options": {
+      "A": "The U.S. Air Force's Ballistic Missile Warning System",
+      "B": "Automated car insurance risk calculation networks",
+      "C": "Global financial transaction auditing systems",
+      "D": "The Dartmouth academic communication network"
+    },
+    "correct_answer": "A",
+    "explanation": "The IBM 7090 supported military missile warning operations. The transcript states, \"At the time, that was enough computing power to help with the U.S. Air Force's Ballistic Missile Warning System.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Why must humans label data for modern AI systems prior to training?",
+    "options": {
+      "A": "Because AI physical sensors collect too much random input",
+      "B": "Because AI systems lack physical body senses and biological brains to judge inputs automatically",
+      "C": "Because computers read data using paper punch cards and tape reels",
+      "D": "Because modern AI algorithms already possess general human intelligence"
+    },
+    "correct_answer": "B",
+    "explanation": "Modern machine learning software lacks physical sensory judgment inherent to humans. The text says, \"Now, most kinds of artificial intelligence don’t have things like senses, a body, or a brain that can automatically judge a lot of different things like a human baby does.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which key AI concept discussed in the series originated during or shortly after the Dartmouth Conference?",
+    "options": {
+      "A": "Mobile smartphone microprocessors",
+      "B": "Social media recommendation feeds",
+      "C": "Artificial neural networks",
+      "D": "Autonomous vehicle insurance models"
+    },
+    "correct_answer": "C",
+    "explanation": "Artificial neural networks were conceived around the time of the conference. The transcript notes, \"Many of the concepts that we’ll talk about in Crash Course AI, like artificial neural networks, were dreamed up and developed during this conference and in the few years that followed.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What simple capability did early AI programs possess in 1956?",
+    "options": {
+      "A": "Recognizing faces in selfie photographs",
+      "B": "Autocompleting text messages on smartphones",
+      "C": "Screening job applications automatically",
+      "D": "Distinguishing between a triangle and a circle"
+    },
+    "correct_answer": "D",
+    "explanation": "Early 1956 AI could perform very basic geometric shape recognition. The transcript states, \"Back then, an AI could maybe tell the difference between a triangle and a circle, but it definitely couldn’t recognize my face in a photo like John Green-bot did earlier!\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which everyday practical function of AI is listed in the transcript as a non-obvious application?",
+    "options": {
+      "A": "Determining car insurance costs and loan approvals",
+      "B": "Vacuuming floors like a Roomba device",
+      "C": "Responding to voice requests on Alexa",
+      "D": "Answering any arbitrary human question in science fiction"
+    },
+    "correct_answer": "A",
+    "explanation": "Financial evaluation algorithms are everyday non-obvious uses of AI. The transcript notes, \"AI helps determine how expensive our car insurance is, or whether we get approved for a loan.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "How does the transcript characterize the progression of major technological shifts like the AI Revolution?",
+    "options": {
+      "A": "As sudden events triggered by individual breakthrough inventions",
+      "B": "As long-term processes shaped by many small decisions rather than single events",
+      "C": "As artistic trends guided by science fiction literature",
+      "D": "As quick policy changes mandated by government surveillance"
+    },
+    "correct_answer": "B",
+    "explanation": "Revolutions unfold continuously over time rather than in a single moment. The text observes, \"The AI Revolution didn’t begin with a single event, idea, or invention.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "What analogy is used to illustrate how a newly built artificial intelligence system lacks built-in knowledge?",
+    "options": {
+      "A": "A cassette tape drive inside an IBM supercomputer",
+      "B": "An iPhone processor running billions of FLOPS",
+      "C": "A human baby perceiving the world and learning from consequences",
+      "D": "An online system evaluating loan documents"
+    },
+    "correct_answer": "C",
+    "explanation": "A fresh AI system starts with no stored knowledge, much like a human baby. The transcript confirms, \"See, an artificial intelligence doesn’t really “know” anything when it’s first created, kind of like a human baby.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Which topic is explicitly announced for the upcoming episode of Crash Course AI?",
+    "options": {
+      "A": "The hardware architecture of the IBM 7090",
+      "B": "Step-by-step assembly of Roomba vacuum sensors",
+      "C": "Biographies of early researchers like McCarthy and Minsky",
+      "D": "Supervised, unsupervised, and reinforcement learning techniques"
+    },
+    "correct_answer": "D",
+    "explanation": "The next episode covers core learning paradigms. The transcript states, \"Next time, we’ll start to dive into technical ideas like supervised, unsupervised, and reinforcement learning.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "Why is the fictional concept of generalized AI described as unrealistic in the transcript?",
+    "options": {
+      "A": "Because fiction writers assume machines can do anything a human can do across any domain",
+      "B": "Because modern hardware is limited to recognizing geometric shapes",
+      "C": "Because AI algorithms depend exclusively on 18th-century industrial concepts",
+      "D": "Because punch cards cannot process digital datasets"
+    },
+    "correct_answer": "A",
+    "explanation": "Assuming a machine can perform every human task ignores current software limits. The text notes, \"Fiction writers like to imagine a more generalized AI, one that can answer any question we might have, and do anything a human can do.\"",
+    "difficulty": "hard"
+  },
+  {
+    "domain": "AI",
+    "duration_type": "6months",
+    "week_number": 1,
+    "question_text": "To what physical property is a computer's overall processing speed directly linked according to the text?",
+    "options": {
+      "A": "The room volume required to house the server",
+      "B": "The number of transistors available to perform operations",
+      "C": "The total volume of internet traffic routed through it",
+      "D": "The physical width of paper punch cards fed into it"
+    },
+    "correct_answer": "B",
+    "explanation": "Transistors dictate hardware processing rates. As stated in the transcript, \"The speed of a computer is linked to the number of transistors it has to do operations.\"",
+    "difficulty": "hard"
+  }
+]

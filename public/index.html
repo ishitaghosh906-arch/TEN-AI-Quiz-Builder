@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Generate AI-powered MCQ quiz banks using Google Gemini AI.">
+
+    <title>AI Quiz Builder | Powered by Gemini</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient ambient-purple"></div>
+    <div class="ambient ambient-blue"></div>
+    <div class="ambient ambient-green"></div>
+
+    <header class="header">
+        <div class="container nav">
+
+            <a href="/" class="logo">
+                <span class="logo-icon">✧</span>
+                AI <span class="gradient-text">Quiz Builder</span>
+            </a>
+
+            <span class="status-badge">
+                <span class="status-dot"></span>
+                Powered by Gemini AI
+            </span>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    ✦ SMART QUIZ GENERATION
+                </span>
+
+                <h1>
+                    Create Quizzes<br>
+                    with <span class="gradient-text">AI Power.</span>
+                </h1>
+
+                <p>
+                    Generate structured, engaging and verified
+                    MCQ question banks using Google Gemini AI.
+                </p>
+
+                <div class="hero-features">
+
+                    <div class="feature">
+                        <span class="feature-icon">⚡</span>
+                        <span>AI Generation</span>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Verified Questions</span>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">▣</span>
+                        <span>All Devices</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="brain-glow">
+                    <span>🧠</span>
+                </div>
+
+                <div class="floating-card">
+                    <span>✦</span> AI is ready!
+                </div>
+            </div>
+
+        </section>
+
+        <section class="generator-card">
+
+            <div class="section-heading">
+
+                <div class="section-icon">✧</div>
+
+                <div>
+                    <h2>Generate Your Quiz</h2>
+                    <p>
+                        Customize your quiz settings and let AI do the magic!
+                    </p>
+                </div>
+
+            </div>
+
+            <form id="quizForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="domain">DOMAIN</label>
+
+                        <input
+                            id="domain"
+                            type="text"
+                            value="Artificial Intelligence (AI)"
+                            disabled
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="duration">DURATION</label>
+
+                        <select id="duration" required>
+                            <option value="">Select duration</option>
+                            <option value="1month">1 Month</option>
+                            <option value="45days">45 Days</option>
+                            <option value="6months" selected>6 Months</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="week">WEEK</label>
+
+                        <input
+                            id="week"
+                            type="text"
+                            value="Week 1"
+                            disabled
+                        >
+                    </div>
+
+                </div>
+
+                <button
+                    type="submit"
+                    id="generateBtn"
+                    class="generate-btn"
+                >
+                    ✨ Generate Quiz <span>→</span>
+                </button>
+
+                <div id="loading" class="loading hidden">
+                    <span class="loader"></span>
+                    Generating your 30 questions with Gemini AI...
+                    Please wait.
+                </div>
+
+                <div id="errorMessage" class="error-message hidden"></div>
+
+            </form>
+
+        </section>
+
+        <section id="resultsSection" class="results-section hidden">
+
+            <div class="results-heading">
+
+                <div>
+                    <span class="eyebrow">✦ YOUR RESULTS</span>
+                    <h2>Generated Quiz Bank</h2>
+                    <p id="questionCount"></p>
+                </div>
+
+                <button id="downloadBtn" class="download-btn">
+                    ↓ Download JSON
+                </button>
+
+            </div>
+
+            <div id="quizResults"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            AI Quiz Builder <span>✦</span>
+            Built with JavaScript and Google Gemini AI
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

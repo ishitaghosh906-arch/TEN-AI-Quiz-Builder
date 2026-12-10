@@ -12,9 +12,10 @@ function saveQuizBank({ questions, domain, duration, weekNumber }) {
         .replace(/[^a-z0-9]+/g, "-")
         .replace(/^-|-$/g, "");
 
+    // Save generated quizzes separately from backup quizzes
     const outputDir = path.join(
         __dirname,
-        "../seeds/quizQuestions",
+        "../seeds/generatedQuizQuestions",
         domainFolder
     );
 
@@ -31,7 +32,7 @@ function saveQuizBank({ questions, domain, duration, weekNumber }) {
         "utf8"
     );
 
-    console.log("\nQuiz Bank Saved Successfully!");
+    console.log("\nGenerated Quiz Saved Successfully!");
     console.log("File:", outputFile);
     console.log("Total Questions:", questions.length);
 }
